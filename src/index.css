@@ -1,0 +1,54 @@
+.site.ant-layout {
+  min-height: 100vh;
+  background: #f4f8f5;
+}
+
+.site-header.ant-layout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-inline: clamp(1.25rem, 6vw, 5rem);
+  background: #fff;
+  border-bottom: 1px solid #dce8e0;
+}
+
+.site-brand {
+  color: #205540;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.site-brand:hover {
+  color: #173e30;
+}
+
+.site-language {
+  min-height: 40px;
+  padding-inline: 0.65rem;
+  border: 1px solid #dce8e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #183e31;
+  font: inherit;
+  line-height: normal;
+}
+
+.site-content {
+  display: grid;
+  align-content: center;
+  padding: clamp(1.25rem, 6vw, 5rem);
+}
+
+.home {
+  max-width: 42rem;
+}
+
+.home h1.ant-typography {
+  color: #183e31;
+  font-size: clamp(2rem, 5vw, 3.45rem);
+}
+
+.home .ant-typography {
+  font-size: 1.0625rem;
+}
