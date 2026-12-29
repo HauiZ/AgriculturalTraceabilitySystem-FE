@@ -1,3 +1,8 @@
+---
+trigger: model_decision
+description: Use for VTA frontend stack, development commands, and general implementation conventions.
+---
+
 # Frontend Overview
 
 VTA manages agricultural traceability. The pilot uses export durian and includes an operations workspace and public QR lookup. Use the VTA specification and backlog in the parent workspace's `docs/` directory to confirm story scope and acceptance criteria. Use the current API contract for implementation details.

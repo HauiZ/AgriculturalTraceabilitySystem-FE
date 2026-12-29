@@ -27,4 +27,4 @@ npm run build
 - `src/i18n/` chứa trạng thái ngôn ngữ và bản dịch `vi`, `en`. Tiếng Việt là mặc định, lựa chọn ngôn ngữ trên thanh đầu trang được lưu trên trình duyệt.
 - `src/lib/api/` chứa cấu hình dùng chung cho truy vấn dữ liệu.
 - `src/theme/` chứa theme Ant Design.
-- `.agent/rules/` chứa quy tắc phát triển. `AGENTS.md` trỏ đến các quy tắc đó.
+- `.agents/rules/` chứa quy tắc phát triển. `AGENTS.md` trỏ đến các quy tắc đó.

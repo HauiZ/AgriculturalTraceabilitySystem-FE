@@ -1,3 +1,8 @@
+---
+trigger: model_decision
+description: Use when working on traceability, QR lookup, or public and private VTA workflows.
+---
+
 # Traceability and QR Workflows
 
 ## Access and lookup

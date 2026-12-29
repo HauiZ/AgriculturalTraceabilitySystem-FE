@@ -1,3 +1,8 @@
+---
+trigger: model_decision
+description: Use when organizing frontend files, adding routes, or integrating APIs.
+---
+
 # Project Structure and API Integration
 
 | Area                      | Usual home                         |
