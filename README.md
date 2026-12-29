@@ -1,17 +1,17 @@
 # Agricultural Traceability System FE
 
-Frontend của VTA, hệ thống quản trị nghiệp vụ và truy xuất nguồn gốc nông sản. Bản khởi tạo lấy cấu trúc React, TypeScript, Vite và Ant Design từ `unlocked-cms`, với trang mở đầu và cấu hình riêng cho VTA.
+VTA is a responsive web frontend for agricultural operations and traceability. It uses React, TypeScript, Vite, and Ant Design. The initial project structure is based on `unlocked-cms`, with a VTA-specific home page and configuration.
 
-## Chạy local
+## Local development
 
-Yêu cầu Node.js 20.19+ thuộc dòng 20 hoặc Node.js 22.12 trở lên, cùng npm.
+Use Node.js 20.19 or later in the 20.x series, or Node.js 22.12 or later, with npm.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Vite in địa chỉ local khi khởi động.
+Vite prints the local URL when it starts.
 
 ```sh
 npm run lint
@@ -19,12 +19,16 @@ npm run format:check
 npm run build
 ```
 
-## Cấu trúc
+## Project structure
 
-- `src/AppShell.tsx` cấu hình provider giao diện, React Query và router.
-- `src/router/`, `src/pages/` chứa route và màn hình.
-- `src/layouts/` chứa khung trang dùng chung. `src/features/` dành cho các module nghiệp vụ.
-- `src/i18n/` chứa trạng thái ngôn ngữ và bản dịch `vi`, `en`. Tiếng Việt là mặc định, lựa chọn ngôn ngữ trên thanh đầu trang được lưu trên trình duyệt.
-- `src/lib/api/` chứa cấu hình dùng chung cho truy vấn dữ liệu.
-- `src/theme/` chứa theme Ant Design.
-- `.agents/rules/` chứa quy tắc phát triển. `AGENTS.md` trỏ đến các quy tắc đó.
+- `src/AppShell.tsx` configures Ant Design, TanStack Query, and React Router.
+- `src/router/` defines routes, and `src/pages/` contains page components.
+- `src/layouts/` contains shared layouts. `src/features/` is for business features.
+- `src/i18n/` contains locale state and translations for `vi` and `en`. Vietnamese is the default. The language selected in the header is stored in the browser.
+- `src/lib/api/` contains shared data-query configuration.
+- `src/theme/` contains the Ant Design theme.
+
+## Contributor guidance
+
+- [AGENTS.md](AGENTS.md) links to the development rules in `.agents/rules/`.
+- `.agents/skills/` contains the UI/UX Pro Max and Web Design Guidelines skills shared by Codex and Antigravity.
